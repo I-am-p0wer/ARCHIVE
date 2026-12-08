@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0914">
+  <meta name="description" content="CTF_ARCHIVE — CTF writeups, research and projects.">
+  <title>CTF_ARCHIVE // Digital Knowledge Repository</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">⌁</span> CTF<span>_</span>ARCHIVE</a>
+    <nav aria-label="Main navigation">
+      <a href="#writeups" data-i18n="nav_writeups">Writeups</a>
+      <a href="#research" data-i18n="nav_research">Research</a>
+      <a href="#projects" data-i18n="nav_projects">Projects</a>
+      <a href="#about" data-i18n="nav_about">About</a>
+    </nav>
+    <button class="lang-switch" id="langSwitch" type="button" aria-label="Switch language">EN / JP</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="pulse"></span><span data-i18n="system">SYSTEM STATUS: ONLINE</span></p>
+        <p class="terminal-line">guest@ctf-archive:~$ <span data-i18n="command">whoami</span></p>
+        <h1><span data-i18n="hero_line1">BREAK THE</span><br><em data-i18n="hero_line2">CODE.</em></h1>
+        <p class="hero-sub" data-i18n="hero_sub">CTF writeups, digital investigations, and experiments beyond the obvious.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#writeups" data-i18n="explore">EXPLORE ARCHIVE <span>↗</span></a>
+          <a class="button secondary" href="#about" data-i18n="about_me">ABOUT ME</a>
+        </div>
+      </div>
+      <div class="hero-aside" aria-hidden="true">
+        <div class="orb"></div>
+        <div class="data-card">
+          <span>ARCHIVE_INDEX</span>
+          <strong>001<span>—</span>∞</strong>
+          <small>KNOWLEDGE IS A WEAPON</small>
+        </div>
+        <div class="vertical-label">UNAUTHORIZED CURIOSITY ENCOURAGED</div>
+      </div>
+      <div class="hero-footer"><span>01 // INTRODUCTION</span><span>SCROLL TO DECRYPT ↓</span></div>
+    </section>
+
+    <section class="section" id="writeups">
+      <div class="section-heading">
+        <div><p class="kicker">01 / KNOWLEDGE BASE</p><h2 data-i18n="writeups_title">CTF <span>WRITEUPS</span></h2></div>
+        <p data-i18n="writeups_desc">解法だけでなく、考えた過程も記録する。</p>
+      </div>
+      <div class="filter-row" aria-label="Writeup categories">
+        <button class="filter active" data-filter="all">ALL</button>
+        <button class="filter" data-filter="WEB">WEB</button>
+        <button class="filter" data-filter="REV">REV</button>
+        <button class="filter" data-filter="CRYPTO">CRYPTO</button>
+        <button class="filter" data-filter="OSINT">OSINT</button>
+        <button class="filter" data-filter="MISC">MISC</button>
+      </div>
+      <div class="cards" id="writeupCards">
+        <article class="archive-card" data-category="MISC">
+          <div class="card-top"><span class="tag">MISC</span><span class="card-id">#001</span></div>
+          <h3 data-i18n="sample_title">First entry goes here</h3>
+          <p data-i18n="sample_desc">Your first CTF writeup can replace this sample card.</p>
+          <div class="card-bottom"><span>CTF_NAME / 2026</span><a href="writeups/sample.html" aria-label="Open sample writeup">↗</a></div>
+        </article>
+        <article class="archive-card placeholder">
+          <div class="card-top"><span class="tag muted">COMING SOON</span><span class="card-id">#002</span></div>
+          <h3 data-i18n="empty_title">More records incoming</h3>
+          <p data-i18n="empty_desc">New discoveries will be indexed here.</p>
+          <div class="card-bottom"><span>ARCHIVE / PENDING</span><span>···</span></div>
+        </article>
+        <article class="archive-card placeholder">
+          <div class="card-top"><span class="tag muted">COMING SOON</span><span class="card-id">#003</span></div>
+          <h3 data-i18n="empty_title">More records incoming</h3>
+          <p data-i18n="empty_desc">New discoveries will be indexed here.</p>
+          <div class="card-bottom"><span>ARCHIVE / PENDING</span><span>···</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split-section" id="research">
+      <div>
+        <p class="kicker">02 / FIELD NOTES</p>
+        <h2 data-i18n="research_title">RESEARCH <span>& NOTES</span></h2>
+        <p class="section-copy" data-i18n="research_desc">OSINT、Reverse Engineering、Crypto、Forensics。調査で見つけたことや学習メモを蓄積する。</p>
+      </div>
+      <div class="topic-list">
+        <div><span>01</span><strong>OSINT</strong><small>OPEN SOURCE INTELLIGENCE</small><b>↗</b></div>
+        <div><span>02</span><strong>REVERSE</strong><small>REVERSE ENGINEERING</small><b>↗</b></div>
+        <div><span>03</span><strong>CRYPTO</strong><small>CRYPTANALYSIS</small><b>↗</b></div>
+        <div><span>04</span><strong>FORENSICS</strong><small>DIGITAL FORENSICS</small><b>↗</b></div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading">
+        <div><p class="kicker">03 / BUILT FROM SCRATCH</p><h2 data-i18n="projects_title">PROJECT <span>LOG</span></h2></div>
+        <p data-i18n="projects_desc">自作CTF問題、ツール、実験の記録。</p>
+      </div>
+      <div class="project-panel">
+        <div class="project-symbol">⌘</div>
+        <div><span class="tag">LAB / EXPERIMENTS</span><h3 data-i18n="project_placeholder">Projects will be listed here.</h3><p data-i18n="project_desc">A home for challenge ideas, small tools, and ongoing experiments.</p></div>
+        <span class="project-status">IN DEVELOPMENT</span>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-inner">
+        <p class="kicker">04 / OPERATOR PROFILE</p>
+        <h2 data-i18n="about_title">ABOUT <span>THE OPERATOR</span></h2>
+        <p data-i18n="about_desc">CTFを通じて、仕組みを理解し、手を動かし、発見を記録する。ここはそのための個人アーカイブ。</p>
+        <p class="about-prompt">root@ctf-archive:~$ <span class="cursor">_</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#">⌁ CTF<span>_</span>ARCHIVE</a><span>© 2026 // END OF TRANSMISSION</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>
